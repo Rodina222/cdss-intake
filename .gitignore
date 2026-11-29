@@ -22,3 +22,5 @@ __pycache__/
 .env
 .env.*
 !.env.example
+audio/
+CDSS/cdss-intake/data/audio/
